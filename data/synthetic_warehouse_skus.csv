@@ -1,0 +1,5 @@
+﻿sku,item_name,pack_size,par_units,on_hand_cases,loose_units,open_po_units
+SKU-101,Sparkling Water 355mL,24,240,6,12,48
+SKU-102,Cold Brew Concentrate,6,60,2,4,0
+SKU-103,Oat Barista Carton,12,120,8,0,24
+SKU-104,Craft Soda Variety,24,192,1,6,0
