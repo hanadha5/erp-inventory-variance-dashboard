@@ -12,3 +12,11 @@ python src/inventory_alert_engine.py
 ```
 
 *Disclaimer: 100% synthetic SKU data for academic portfolio demonstration.*
+
+## Visual Output & Verification (ACTG 1P01 / STAT 1P98 Z-Test Shrinkage & ITIS 1P97 Linear Programming Reorder Optimizer)
+![Chart](inventory_variance.png)
+
+```bash
+pip install numpy scipy matplotlib pytest
+pytest -v
+```
